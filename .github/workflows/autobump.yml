@@ -34,7 +34,9 @@ defaults:
 
 jobs:
   autobump:
-    runs-on: ubuntu-latest
+    # `brew bump` audits casks, which reads app bundles' Info.plist with
+    # `plutil`, so it needs macOS for casks with `app`.
+    runs-on: macos-26
     steps:
       # Pull requests opened with GITHUB_TOKEN do not trigger tests.yml,
       # so open them with the GitHub App token instead.
