@@ -1,6 +1,6 @@
 cask "claudemelt" do
-  version "0.1.0"
-  sha256 "b43ae6982fde1719585b7dea27915babb2f302e60964c07b508a2a5d0a049fe3"
+  version "0.1.1"
+  sha256 "d27b2c65a604b257988d3c425b03932f9b355f4f677afc1dfd3bc8bf118f9b22"
 
   url "https://github.com/p-chan/AgentMelts/releases/download/claudemelt-v#{version}/ClaudeMelt-#{version}.zip"
   name "ClaudeMelt"
