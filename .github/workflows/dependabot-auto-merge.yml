@@ -17,7 +17,14 @@ defaults:
 
 jobs:
   auto-merge:
-    if: ${{ github.event.pull_request.user.login == 'dependabot[bot]' }}
+    # GITHUB_TOKEN enabled auto-merge on #16, which changes workflow files,
+    # when Dependabot opened it, but was refused after a person reopened it.
+    # Run only when Dependabot started the run, and merge others by hand.
+    if: >-
+      ${{
+        github.event.pull_request.user.login == 'dependabot[bot]' &&
+        github.actor == 'dependabot[bot]'
+      }}
     runs-on: ubuntu-slim
     permissions:
       contents: write
