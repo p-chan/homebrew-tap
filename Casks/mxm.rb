@@ -1,9 +1,9 @@
 cask "mxm" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.6.5"
-  sha256 arm:   "760ddffd3cad881a2c90d0930fd17dbf9a485c350965c8f9d8ebc5bd87f9dbc7",
-         intel: "609e12b91b6e0dc778fba8a6e3f12a549a4ea443a4c4d986e8e1ea193da36ce5"
+  version "0.6.6"
+  sha256 arm:   "a210cd075a9182ad2c629419581ec8a8cc9a962b0024065e6e5667c4b723d8c2",
+         intel: "2acfed74c904ae6c594a0d07335bdd459f2f9bf1816fd485e1408e1c2bf49146"
 
   url "https://github.com/p-chan/mxm/releases/download/v#{version}/mxm-#{arch}-apple-darwin.tar.xz"
   name "mxm"
